@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "AZURE_MANAGEMENT_GROUP_ID": "f0db4f92-7ad0-1308-432c-8aba7db3668c",
+    "TABLE_STORAGE_CONNECTION": "UseDevelopmentStorage=true",
+    "MONITOR_ALERTS_SCHEDULE": "0 */1 * * * *",
+    "SERVICE_HEALTH_SCHEDULE": "0 */1 * * * *",
+    "POLICY_COMPLIANCE_SCHEDULE": "0 */1 * * * *",
+    "DEFENDER_ASSESSMENTS_SCHEDULE": "0 */1 * * * *"
+  }
+}
